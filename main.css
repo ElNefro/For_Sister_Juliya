@@ -1,0 +1,307 @@
+/* --- 07>2K5 AB8;8 --- */
+:root {
+    --bg: #f8fafb;
+    --primary: #87CEEB; /* A8=89 */
+    --accent: #32CD32; /* 6Q;BK9 */
+    --muted: rgb(0, 0, 0);
+    --card: rgb(255, 255, 255);
+    --radius: 14px;
+    --container: 1100px;
+    font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        "Helvetica Neue",
+        Arial;
+}
+
+
+
+body {
+    margin: 0;
+    background: linear-gradient(120deg, rgb(81, 160, 229), #28f928);
+    color: rgb(15, 23, 42);
+    line-height: 1.45;
+}
+
+a {
+    color: inherit;
+}
+
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header / Hero --- */
+header {
+    background: linear-gradient(120deg, rgba(30, 136, 229, 0.12), rgba(255, 193, 7, 0.06));
+    padding: 22px 0;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo .brand {
+    font-weight: 700;
+    font-size: 18px;
+}
+.nav .menu {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn.secondary {
+    background: transparent;
+    border: 2px solid rgba(15, 23, 42, 0.06);
+    color: var(--primary);
+}
+
+/* Hero main */
+.hero {
+
+    padding: 48px 0 72px;
+    display: grid;
+    grid-template-columns: 1fr 480px;
+    gap: 32px;
+    align-items: center;
+}
+.hero h1 {
+    font-size: 34px;
+    margin: 0 0 12px;
+}
+.hero p.lead {
+    font-size: 18px;
+    color: var(--muted);
+    margin: 0 0 20px;
+}
+.hero .key-slogan {
+    background: rgba(160, 155, 155, 0.31);
+    backdrop-filter: blur(66px);
+    padding: 16px;
+    border-radius: 20px;
+    border: groove;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+}
+.hero-visual {
+
+
+    clip-path: circle(100% at 50% 20%);  /*top right bottom left */
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    height: 471px;
+    width: 505px;
+    border-radius: 268px;
+}
+img {
+    position: relative;
+    bottom: calc(-6%);
+    left: calc(23%);
+    margin: -20px;
+    max-width: 130%;
+    height: auto;
+    display: block;
+}
+
+/* Sections */
+section {
+    padding: 44px 0;
+}
+h2 {
+    font-size: 22px;
+    margin: 0 0 14px;
+}
+.card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(16, 24, 40, 0.04);
+}
+
+/* Why me */
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+    align-items: start;
+}
+.qualities {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.quality {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.quality .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+/* Experience / Timeline */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.timeline-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+.timeline-item .year {
+    font-weight: 700;
+    color: var(--primary);
+    min-width: 68px;
+}
+
+/* Formats */
+.formats {
+    display: flex;
+    gap: 16px;
+}
+.format {
+    flex: 1;
+    padding: 18px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #fff, #fbfdff);
+    box-shadow: 0 6px 12px rgba(16, 24, 40, 0.03);
+}
+
+/* How lessons */
+.icons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+.icon-card {
+    text-align: center;
+    padding: 14px;
+}
+
+/* Reviews carousel */
+.carousel {
+    position: relative;
+}
+.reviews {
+    display: flex;
+    gap: 14px;
+    overflow: hidden;
+}
+.review {
+    min-width: 320px;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    padding: 16px;
+    background: linear-gradient(180deg, #fff, #fcfeff);
+    box-shadow: 0 6px 16px rgba(16, 24, 40, 0.04);
+}
+.carousel-controls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 12px;
+}
+.dot-btn {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e6e9ee;
+    border: 0;
+}
+.dot-btn.active {
+    background: var(--primary);
+}
+
+/* Offers */
+.offers {
+    display: flex;
+    gap: 16px;
+}
+.offer {
+    flex: 1;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+}
+.offer.big {
+    background: linear-gradient(90deg, var(--primary), #0b63b8);
+    color: white;
+}
+
+/* CTA */
+.cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Footer */
+footer {
+    padding: 28px 0;
+    border-top: 1px solid rgba(15, 23, 42, 0.04);
+}
+.contacts {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+    .hero-visual {
+        height: 280px;
+    }
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+    .formats {
+        flex-direction: column;
+    }
+    .icons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .reviews {
+        padding-bottom: 8px;
+    }
+    .offers {
+        flex-direction: column;
+    }
+}
+@media (max-width: 560px) {
+    h1 {
+        font-size: 24px;
+    }
+    .hero p.lead {
+        font-size: 15px;
+    }
+}
